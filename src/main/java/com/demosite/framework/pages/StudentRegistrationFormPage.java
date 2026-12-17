@@ -82,6 +82,7 @@ public class StudentRegistrationFormPage {
     @FindBy(id = "hobbies-checkbox-1")
     private WebElement hobbiesSportsInput;
     public void selectSportsHobby() {
+        logger.info("Selecting Sports hobby");
         hobbiesSportsInput.click();
     }
 
@@ -89,6 +90,7 @@ public class StudentRegistrationFormPage {
     @FindBy(id = "hobbies-checkbox-2")
     private WebElement hobbiesReadingInput;
     public void selectReadingHobby() {
+        logger.info("Selecting Reading hobby");
         hobbiesReadingInput.click();
     }
 
@@ -96,6 +98,7 @@ public class StudentRegistrationFormPage {
     @FindBy(id = "hobbies-checkbox-3")
     private WebElement hobbiesMusicInput;
     public void selectMusicHobby() {
+        logger.info("Selecting Music hobby");
         hobbiesMusicInput.click();
     }
 
@@ -103,6 +106,7 @@ public class StudentRegistrationFormPage {
     @FindBy(id = "currentAddress")
     private WebElement currentAddressInput;
     public void enterCurrentAddress(String address) {
+        logger.info("Entering Address");
         currentAddressInput.sendKeys(address);
     }
 
@@ -110,12 +114,11 @@ public class StudentRegistrationFormPage {
     @FindBy(id = "react-select-3-input")
     private WebElement clickOnSelectStateInput;
     public void selectStateDropdown() {
+        logger.info("Selecting state");
         clickOnSelectStateInput.click();
     }
 
     // Select State - NCR
-    @FindBy(xpath = "//div[text()='NCR']")
-    private WebElement clickOnStateInput;
     public void selectState(String state) {
         WebElement stateOption = wait.until(
                 ExpectedConditions.elementToBeClickable(
@@ -138,11 +141,10 @@ public class StudentRegistrationFormPage {
     @FindBy(id = "react-select-4-input")
     private WebElement clickOnSelectCityInput;
     public void selectCityDropdown() {
+        logger.info("Selecting City");
         clickOnSelectCityInput.click();
     }
-    // Select City - Delhi
-    @FindBy(xpath = "//div[text()='Delhi']")
-    private WebElement clickOnCityInput;
+
     public void selectCity(String city) {
         WebElement cityOption = wait.until(
                 ExpectedConditions.elementToBeClickable(
@@ -166,7 +168,7 @@ public class StudentRegistrationFormPage {
 
 
     public void selectGender(String gender) {
-
+        logger.info("Selecting gender");
         if (gender == null || gender.isBlank()) {
             return;
         }
@@ -181,13 +183,12 @@ public class StudentRegistrationFormPage {
     private WebElement clickOnSubmitButton;
 
     public void clickSubmitButton() {
+        logger.info("Clicking on Submit Button");
         JavascriptExecutor js = (JavascriptExecutor) driver;
-        // Scroll to the Submit button
         js.executeScript(
                 "arguments[0].scrollIntoView({block:'center'});",
                 clickOnSubmitButton
         );
-        // Click using JavaScript
         js.executeScript(
                 "arguments[0].click();",
                 clickOnSubmitButton

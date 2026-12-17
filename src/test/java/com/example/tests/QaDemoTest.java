@@ -1,4 +1,5 @@
 package com.example.tests;
+import com.demosite.framework.config.ConfigReader;
 import org.openqa.selenium.OutputType;
 import org.openqa.selenium.TakesScreenshot;
 import org.testng.ITestResult;
@@ -41,7 +42,7 @@ public class QaDemoTest extends BasePage
     public void practiceFormOpeningBeforeEachTest(Method method) {
         extent = ExtentReportManager.getReport();
         test = extent.createTest(method.getName());
-        DriverFactory.getDriver().get("https://demoqa.com/automation-practice-form ");
+        DriverFactory.getDriver().get(ConfigReader.get("demoqa.url"));
         am = new StudentRegistrationFormPage();
     }
 
