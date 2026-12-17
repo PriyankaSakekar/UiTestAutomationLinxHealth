@@ -1,0 +1,20 @@
+[
+  {
+    "testCase": "Missing Gender",
+    "firstName": "John",
+    "lastName": "Doe",
+    "email": "j@d.com",
+    "gender": "",
+    "mobile": "8541254785",
+    "dob": "21 Jan 1988",
+    "subject": "Chemistry",
+    "hobby": "Reading",
+    "address": "98 East street Kolkata",
+    "state": "Haryana",
+    "city": "Panipat",
+    "picture": "src/test/resources/TestData/TC2_Image.jpg",
+    "expectedResult": "Failure",
+    "invalidField": "gender"
+
+  }
+]

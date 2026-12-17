@@ -1,0 +1,7 @@
+{
+  "environment": {
+    "envType": "local",
+    "browser": "Chrome",
+    "arguments": ["--start-maximized"]
+  }
+}

@@ -1,0 +1,19 @@
+[
+    {
+        "testCase": "Valid Registration",
+        "firstName": "Rahul",
+        "lastName": "Sharma",
+        "email": "rahul.sharma@example.com",
+        "gender": "Male",
+        "mobile": "9876543210",
+        "dob": "15 Jul 1995",
+        "subject": "Maths",
+        "hobby": "Sports",
+        "address": "123 MG Road, Pune",
+        "state": "NCR",
+        "city": "Delhi",
+        "picture": "src/test/resources/TestData/TC1_Image.jpg",
+        "expectedResult": "Success",
+        "invalidField": ""
+    }
+]
