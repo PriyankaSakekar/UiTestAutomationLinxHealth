@@ -1,39 +1,32 @@
-# DemoQA UI Test Automation Framework
+# Framework: UI Test Automation
 
 ## Project Overview
 
-This framework automates the DemoQA Student Registration Form using Selenium WebDriver, Java, TestNG and Maven. It follows the Page Object Model (POM) design pattern and uses JSON-based data-driven testing.
+This framework automates the DemoQA Student Registration Form using Selenium WebDriver, Java, TestNG and Maven. 
+It follows the Page Object Model (POM) design pattern and uses JSON-based data-driven testing.
 
 **Application URL:** https://demoqa.com/automation-practice-form
 
 ## Technologies Used
-
-| Technology | Purpose |
-|---|---|
-| Java 21 (LTS) | Programming language |
-| Selenium WebDriver | Browser automation |
-| TestNG | Test execution and assertions |
-| Maven | Build and dependency management |
-| Jackson | JSON data processing |
-| Log4j2 | Execution logging |
-| Extent Reports | HTML reporting |
-| IntelliJ IDEA | Development environment |
+1.Java 21 as Programming language
+2.Selenium WebDriver as Browser Automation
+3.TestNG as Test Execution and Assertions
+4.Maven as Build and dependency management
+5.Log4j2 for Execution logging
+6.Intellij IDEA as Development environment
 
 ## Prerequisites
+1.Java JDK 21 (Eclipse Temurin recommended)
+2.Apache Maven
+3.Google Chrome
+4.IntelliJ IDEA (optional for command-line execution)
+5.Internet access for the application and dependency downloads
+6.Compatible ChromeDriver or Selenium Manager configuration, depending on DriverFactory
 
-- Java JDK 21 (Eclipse Temurin recommended)
-- Apache Maven
-- Google Chrome
-- IntelliJ IDEA (optional for command-line execution)
-- Internet access for the application and dependency downloads
-- Compatible ChromeDriver or Selenium Manager configuration, depending on DriverFactory
+## Verify the installations:
+1.java -version
+2.mvn -version
 
-Verify the installations:
-
-```bash
-java -version
-mvn -version
-```
 
 Ensure Maven uses Java 21.
 
@@ -79,8 +72,7 @@ SeleniumSaucelab/
 1. Download and extract the project ZIP file.
 2. Open the project folder containing `pom.xml` in IntelliJ IDEA.
 3. Navigate to **File > Project Structure > Project** and select Java 21 as the Project SDK.
-4. In IntelliJ Maven settings, configure the importer and runner to use Java 21.
-5. Reload the Maven project to download dependencies, or run the following from the project root:
+4. Reload the Maven project to download dependencies, or run the following from the project root:
 
 ```bash
 mvn clean test-compile
